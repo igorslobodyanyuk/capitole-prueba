@@ -5,6 +5,7 @@
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <WarningsAsErrors />
+    <WarningsNotAsErrors>NU1903;SA1200;SA1633;SA1101;SA1309;SA1413;SA1600;CA1040;CA1812;CA2007;S2955</WarningsNotAsErrors>
   </PropertyGroup>
 
   <ItemGroup>

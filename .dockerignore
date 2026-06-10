@@ -1,0 +1,7 @@
+**/.git
+**/.vs
+**/.idea
+**/.dockerignore
+**/bin
+**/obj
+test/
